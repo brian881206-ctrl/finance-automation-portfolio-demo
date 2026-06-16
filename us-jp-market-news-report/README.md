@@ -1,8 +1,8 @@
-# US/Japan Market News Report Automation
+# Daily Market News Report Automation
 
 ## Overview
 
-This project demonstrates a Python workflow for organizing US and Japan market news into structured daily reports. It is designed for investment research support, market monitoring, and financial information automation.
+This project demonstrates a Python workflow for organizing Daily market news into structured daily reports. It is designed for investment research support, market monitoring, and financial information automation.
 
 This public demo focuses on system design and report structure. It does not include paid news content, private data sources, or production credentials.
 
@@ -24,11 +24,11 @@ News sources
 ## Example Report Structure
 
 ```text
-US/Japan Market Daily Report
+Daily Market  Report
 
 1. Market Overview
 2. US Market News
-3. Japan Market News
+3. Taiwan Market News
 4. Sector and Company Events
 5. Risk Events
 6. Watchlist for Next Session
