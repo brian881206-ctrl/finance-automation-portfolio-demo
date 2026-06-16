@@ -1,0 +1,19 @@
+# Local and secret files
+.env
+*.env
+secrets.*
+credentials.*
+token.*
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local outputs
+output/
+reports/private/
+data/private/
+
