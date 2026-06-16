@@ -9,9 +9,9 @@ The goal of this repository is to show project structure, product thinking, data
 
 ## Projects
 
-### 1. US/Japan Market News Report Automation
+### 1. Daily Market News Report Automation
 
-A Python-based workflow for organizing US and Japan market news into structured daily reports.
+A Python-based workflow for organizing Daily news into structured daily reports.
 
 Portfolio focus:
 
