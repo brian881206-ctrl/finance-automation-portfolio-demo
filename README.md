@@ -2,7 +2,7 @@
 
 This repository is a public portfolio demo for two finance automation projects:
 
-1. US/Japan Market News Report Automation
+1.  Daily Market News Report Automation
 2. TXF Signal Telegram Monitor
 
 The goal of this repository is to show project structure, product thinking, data-flow design, and financial automation experience without exposing private trading logic, broker credentials, API keys, paid data, or production code.
