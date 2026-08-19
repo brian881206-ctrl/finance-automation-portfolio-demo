@@ -1,3 +1,4 @@
+<img width="1080" height="1350" alt="S__75579410" src="https://github.com/user-attachments/assets/73a24ed0-efc2-495f-a158-08ba9f61607d" />
 # Finance Automation Portfolio Demo
 
 This repository is a public portfolio demo for two finance automation projects:
